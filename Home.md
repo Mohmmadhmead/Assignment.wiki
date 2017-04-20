@@ -1,0 +1,1 @@
+open sooq Assignment
